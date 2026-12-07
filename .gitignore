@@ -6,3 +6,6 @@
 *.Rproj
 scFastDE.BiocCheck/
 .claude/
+
+# pkgdown site output
+docs/
